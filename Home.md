@@ -2,7 +2,7 @@ Welcome to the C-Program-Begineer wiki!
 
 
 
-Chapter 1:
+ # Chapter 1:
 
 1)Program to wish hello to user
 
